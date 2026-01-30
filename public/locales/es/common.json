@@ -1,0 +1,15 @@
+{
+  "search_placeholder": "Buscar recetas...",
+  "ingredients_heading": "Ingredientes",
+  "instructions_heading": "Instrucciones",
+  "featured_recipes": "Recetas destacadas",
+  "all_recipes": "Todas las recetas",
+  "category_all": "Todas las categorías",
+  "newsletter_title": "Únete a nuestro boletín",
+  "newsletter_placeholder": "Ingresa tu correo",
+  "newsletter_submit": "Suscribirse",
+  "newsletter_success": "¡Gracias por suscribirte!",
+  "newsletter_error": "Ingresa un correo electrónico válido.",
+  "comments_heading": "Comentarios",
+  "share_twitter": "Compartir en Twitter"
+}
